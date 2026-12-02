@@ -3,9 +3,7 @@ title: Namespace Oddity
 description: Notes on software, cloud and self-hosted infrastructure.
 ---
 
-I’m Nico, a DevOps Engineer with a little over four years in the field.
-
-I hope you’re hungry... for nothing.
+Welcome! I hope you’re hungry... for nothing.
 
 Jokes aside, this page is under construction, so some information may be missing or inaccurate.
 
