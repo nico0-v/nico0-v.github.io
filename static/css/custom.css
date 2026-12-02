@@ -11,3 +11,40 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.main-nav .main-nav__item {
+  position: relative;
+}
+
+.main-nav .main-nav__submenu {
+  display: none;
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 0;
+  min-width: 12rem;
+  flex-flow: column nowrap;
+  align-items: stretch;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg);
+  border: 1px solid var(--muted);
+}
+
+.main-nav .main-nav__item:hover > .main-nav__submenu,
+.main-nav .main-nav__item:focus-within > .main-nav__submenu {
+  display: flex;
+}
+
+.main-nav .main-nav__submenu li {
+  width: 100%;
+}
+
+.main-nav .main-nav__submenu li::marker {
+  content: '';
+}
+
+.main-nav .main-nav__submenu a {
+  display: block;
+}

@@ -22,25 +22,40 @@ enableRobotsTXT = true
   weight = 10
 
 [[menu.main]]
+  identifier = 'software'
+  name = 'Software'
+  url = '/software/'
+  weight = 20
+
+[[menu.main]]
   identifier = 'foo'
   name = 'Foo'
-  url = '/foo/'
-  weight = 20
+  url = '/software/foo/'
+  parent = 'software'
+  weight = 10
 
 [[menu.main]]
   identifier = 'bar'
   name = 'Bar'
-  url = '/bar/'
+  url = '/software/bar/'
+  parent = 'software'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'infrastructure'
+  name = 'Infrastructure'
+  url = '/infrastructure/'
   weight = 30
 
 [[menu.main]]
   identifier = 'baz'
   name = 'Baz'
-  url = '/baz/'
-  weight = 40
+  url = '/infrastructure/baz/'
+  parent = 'infrastructure'
+  weight = 10
 
 [[menu.main]]
   identifier = 'writing'
   name = 'Writing'
   url = '/posts/'
-  weight = 50
+  weight = 40

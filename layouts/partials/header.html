@@ -3,8 +3,15 @@
     <li class="nomarker"><h1 class="page__logo"><a href="{{ "/" | relLangURL }}" class="page__logo-inner">{{ .Site.Title }}</a></h1></li>
     {{ $currentPage := . }}
     {{ range .Site.Menus.main }}
-      <li class="main-nav__item">
+      <li class="main-nav__item{{ if .HasChildren }} has-children{{ end }}">
         <a class="nav-main-item{{ if or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) (eq ($currentPage.RelPermalink) (.URL | relLangURL)) }} active{{ end }}" href="{{ .URL | relLangURL }}" title="{{ .Title }}">{{ .Name }}</a>
+        {{ if .HasChildren }}
+          <ul class="main-nav__submenu">
+            {{ range .Children }}
+              <li><a class="nav-main-item{{ if or ($currentPage.IsMenuCurrent "main" .) (eq ($currentPage.RelPermalink) (.URL | relLangURL)) }} active{{ end }}" href="{{ .URL | relLangURL }}" title="{{ .Title }}">{{ .Name }}</a></li>
+            {{ end }}
+          </ul>
+        {{ end }}
       </li>
     {{ end }}
   </ul>
