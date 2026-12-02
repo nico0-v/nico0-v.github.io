@@ -3,7 +3,6 @@ locale = 'en-GB'
 title = 'Namespace Oddity'
 author = 'Nico'
 enableRobotsTXT = true
-sectionPagesMenu = 'main'
 
 [module]
   [[module.imports]]
@@ -16,12 +15,32 @@ sectionPagesMenu = 'main'
   [params.theme]
     palette = 'tokyo-night-dark'
 
-  [params.about]
-    title = 'Nico'
-    description = 'Building software and exploring cloud and self-hosted infrastructure.'
-
 [[menu.main]]
   identifier = 'about'
   name = 'About'
   url = '/about/'
   weight = 10
+
+[[menu.main]]
+  identifier = 'foo'
+  name = 'Foo'
+  url = '/foo/'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'bar'
+  name = 'Bar'
+  url = '/bar/'
+  weight = 30
+
+[[menu.main]]
+  identifier = 'baz'
+  name = 'Baz'
+  url = '/baz/'
+  weight = 40
+
+[[menu.main]]
+  identifier = 'writing'
+  name = 'Writing'
+  url = '/posts/'
+  weight = 50

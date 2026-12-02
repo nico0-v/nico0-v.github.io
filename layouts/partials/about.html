@@ -1,17 +1,10 @@
-{{/* Local Risotto v0.5.1 override: show the site introduction on the home page only. */}}
-{{ if .IsHome }}
-  {{ with .Site.Params.about }}
-    {{ with .logo }}<span class="about__logo" role="img">{{ . }}</span>&nbsp;{{ end }}
-    {{ with .logo_image }}<img class="about__logo" src="{{ . | relURL }}" alt="Logo">{{ end }}
-    <h1 class="about__title">{{ .title }}</h1>
-    {{ with .description }}<p class="about__description">{{ . | markdownify }}</p>{{ end }}
-  {{ end }}
-{{ end }}
-
+{{/* Local Risotto v0.5.1 override. See licenses/risotto-MIT.txt. */}}
+{{ with .Site.Params.socialLinks }}
 <ul class="aside__social-links">
-    {{ range $item := .Site.Params.socialLinks }}
+    {{ range . }}
     <li>
-        <a href="{{ $item.url }}" rel="me" aria-label="{{ $item.title }}" title="{{ $item.title }}"><i class="{{ $item.icon }}" aria-hidden="true"></i></a>&nbsp;
+        <a href="{{ .url }}" rel="me" aria-label="{{ .title }}" title="{{ .title }}"><i class="{{ .icon }}" aria-hidden="true"></i></a>&nbsp;
     </li>
     {{ end }}
 </ul>
+{{ end }}

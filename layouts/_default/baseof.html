@@ -1,4 +1,8 @@
 {{/* Local Risotto v0.5.1 override: use the Hugo locale for the document language. See licenses/risotto-MIT.txt. */}}
+{{ $showAside := or .Site.Params.about .Site.Params.socialLinks }}
+{{ if and (not $showAside) (not .IsHome) }}
+    {{ $showAside = or .Description (or .Params.author (or .Params.date (and .Params.toc .TableOfContents))) }}
+{{ end }}
 <!DOCTYPE html>
 <html lang="{{- site.Language.Locale -}}">
 
@@ -7,7 +11,7 @@
     </head>
 
     <body>
-        <div class="page">
+        <div class="page{{ if not $showAside }} page--no-aside{{ end }}">
 
             <header class="page__header">
                 {{- partial "header.html" . -}}
@@ -17,15 +21,19 @@
                 {{- block "main" . }}{{- end }}
             </section>
 
-            <section class="page__aside">
-                <div class="aside__about">
-                    {{- partial "about.html" . -}}
-                </div>
-                <hr>
-                <div class="aside__content">
-                    {{- block "aside" . }}{{- end }}
-                </div>
-            </section>
+            {{- if $showAside }}
+                <section class="page__aside">
+                    {{- if or .Site.Params.about .Site.Params.socialLinks }}
+                        <div class="aside__about">
+                            {{- partial "about.html" . -}}
+                        </div>
+                        <hr>
+                    {{- end }}
+                    <div class="aside__content">
+                        {{- block "aside" . }}{{- end }}
+                    </div>
+                </section>
+            {{- end }}
 
             <footer class="page__footer">
                 {{- partial "footer.html" . -}}

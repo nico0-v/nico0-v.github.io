@@ -1,6 +1,6 @@
 ---
 title: About
-description: A little about Nico and what this site is for.
+description: A little about me and this site.
 ---
 
 I enjoy building software and working with cloud and self-hosted infrastructure. I like projects that help me understand how systems work and turn ideas into something useful.

@@ -1,6 +1,6 @@
 {{/* Local Risotto v0.5.1 override: use current Hugo methods. See licenses/risotto-MIT.txt. */}}
 <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{ . }} &ndash; {{end}}{{ .Site.Title }}{{ end }}</title>
-{{ with .Site.Params.about }}<meta name="description" content="{{ .description }}">{{ end }}
+{{ with .Description | default .Site.Params.description }}<meta name="description" content="{{ . }}">{{ end }}
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="UTF-8"/>
@@ -35,9 +35,6 @@
 {{ if isset .Params "description" }}
   <meta property="og:description" content="{{ with .Description }}{{ . }} &ndash; {{end}}"/>
 {{ else }}
-  {{ with .Site.Params.about }}
-    <meta property="og:description" content="{{ .description }}"/>
-  {{ end }}
+  {{ with .Site.Params.description }}<meta property="og:description" content="{{ . }}"/>{{ end }}
 {{ end }}
 {{ with .Site.Language.Locale}}<meta property="og:locale" content="{{ . }}" />{{ end }}
-{{ with .Site.Params.about }}<meta property="og:image" content="{{ with .logo_image }}{{ . | absURL }}{{ end }}" />{{ end }}

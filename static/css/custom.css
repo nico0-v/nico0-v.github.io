@@ -1,3 +1,13 @@
 :root {
   --font-monospace: "Fira Mono", "Cascadia Code", "SFMono-Regular", "DejaVu Sans Mono", Menlo, Consolas, "Liberation Mono", monospace;
 }
+
+@media (min-width: 45rem) {
+  .page--no-aside {
+    grid-template-areas:
+      "header"
+      "body"
+      "footer";
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
