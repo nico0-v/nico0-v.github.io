@@ -1,5 +1,5 @@
 baseURL = 'https://namespaceoddity.com/'
-languageCode = 'en-gb'
+locale = 'en-GB'
 title = 'Namespace Oddity'
 enableRobotsTXT = true
 
