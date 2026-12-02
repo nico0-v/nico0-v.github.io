@@ -2,13 +2,15 @@
 
 A small Hugo site for notes and articles about software, cloud and self-hosted infrastructure.
 
+The site uses the [Risotto](https://github.com/joeroe/risotto) Hugo theme with its Tokyo Night Dark palette.
+
 ## Edit the pages
 
 - `content/_index.md` is the home page.
 - `content/about.md` is the top-level About page at `/about/`.
 - `content/posts/` is where blog articles go.
 
-To preview locally, install Hugo and run `hugo server` from this directory. Open the address Hugo prints, usually `http://localhost:1313/`.
+To preview locally, install Hugo, Git and Go, then run `hugo server` from this directory. Hugo downloads the theme module on the first build. Open the address Hugo prints, usually `http://localhost:1313/`.
 
 To write a post locally, run:
 

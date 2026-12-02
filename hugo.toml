@@ -1,8 +1,27 @@
 baseURL = 'https://namespaceoddity.com/'
 locale = 'en-GB'
 title = 'Namespace Oddity'
+author = 'Nico'
 enableRobotsTXT = true
+sectionPagesMenu = 'main'
+
+[module]
+  [[module.imports]]
+    path = 'github.com/joeroe/risotto'
+    version = 'v0.5.1'
 
 [params]
-  author = 'Nico'
   description = 'Notes on software, cloud and self-hosted infrastructure.'
+
+  [params.theme]
+    palette = 'tokyo-night-dark'
+
+  [params.about]
+    title = 'Nico'
+    description = 'Building software and exploring cloud and self-hosted infrastructure.'
+
+[[menu.main]]
+  identifier = 'about'
+  name = 'About'
+  url = '/about/'
+  weight = 10
