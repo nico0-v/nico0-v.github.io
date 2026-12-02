@@ -55,7 +55,7 @@ figure.home-hero {
 
 .home-hero img {
   display: block;
-  width: min(100%, 28rem);
+  width: min(100%, 22rem);
   height: auto;
 }
 
@@ -65,12 +65,46 @@ figure.home-hero {
   font-size: 0.875rem;
 }
 
-.spotify-embed {
-  width: min(100%, 32rem);
+.spotify-control {
   margin: 1rem 0 2rem;
 }
 
-.spotify-embed iframe {
+.spotify-play {
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--muted);
+  border-radius: 50%;
+  background: var(--inner-bg);
+  color: var(--link);
+  font: inherit;
+  cursor: pointer;
+}
+
+.spotify-play:hover,
+.spotify-play:focus-visible {
+  border-color: var(--hover);
+  color: var(--hover);
+}
+
+.spotify-play:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.spotify-play[hidden] {
+  display: none;
+}
+
+.spotify-player {
+  width: min(100%, 32rem);
+  margin-top: 0.75rem;
+}
+
+.spotify-player[hidden] {
+  display: none;
+}
+
+.spotify-player iframe {
   display: block;
   width: 100%;
   height: 152px;

@@ -11,6 +11,4 @@ Jokes aside, this page is under construction, so some information may be missing
 
 This page reflects my personal opinions, and the solutions I describe may not be the best fit for your use case.
 
-## The song behind the name
-
 {{< spotify >}}
