@@ -48,14 +48,3 @@
 .main-nav .main-nav__submenu a {
   display: block;
 }
-
-figure.hometown-photo {
-  max-width: 48rem;
-  margin: 1.25rem 0 2rem;
-}
-
-.hometown-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
