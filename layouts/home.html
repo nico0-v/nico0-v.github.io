@@ -1,0 +1,28 @@
+{{ define "main" }}
+  <section class="intro">
+    <p class="eyebrow">SOFTWARE · CLOUD · SELF-HOSTED INFRASTRUCTURE</p>
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+    <p><a class="text-link" href="{{ "/about/" | relURL }}">More about me <span aria-hidden="true">→</span></a></p>
+  </section>
+
+  <section class="writing" aria-labelledby="writing-heading">
+    <div class="section-heading">
+      <h2 id="writing-heading">Recent writing</h2>
+      <a href="{{ "/posts/" | relURL }}">All writing <span aria-hidden="true">→</span></a>
+    </div>
+    {{ $posts := where site.RegularPages "Section" "posts" }}
+    {{ if $posts }}
+      <ul class="post-list">
+        {{ range first 5 $posts.ByDate.Reverse }}
+          <li>
+            <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>
+          </li>
+        {{ end }}
+      </ul>
+    {{ else }}
+      <p class="empty-state">The first article will appear here.</p>
+    {{ end }}
+  </section>
+{{ end }}

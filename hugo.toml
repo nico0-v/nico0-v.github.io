@@ -1,0 +1,8 @@
+baseURL = 'https://namespaceoddity.com/'
+languageCode = 'en-gb'
+title = 'Namespace Oddity'
+enableRobotsTXT = true
+
+[params]
+  author = 'Nico'
+  description = 'Notes on software, cloud and self-hosted infrastructure.'
