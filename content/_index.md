@@ -13,4 +13,4 @@ This page reflects my personal opinions, and the solutions I describe may not be
 
 ## The song behind the name
 
-{{< youtube id="iYYRH4apXDo" title="David Bowie — Space Oddity (Official Video)" >}}
+{{< spotify >}}
