@@ -1,0 +1,10 @@
+{{/* Local Risotto v0.5.1 override: list page translations without deprecated site APIs. */}}
+{{- if .IsTranslated }}
+  <nav class="languages" aria-label="Available translations">
+    {{- range .AllTranslations }}
+      <a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}">
+        {{- with .Language.Label }}{{ . }}{{ else }}{{ .Language.Name }}{{ end -}}
+      </a>
+    {{- end }}
+  </nav>
+{{- end }}
