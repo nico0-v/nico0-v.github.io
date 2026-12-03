@@ -10,3 +10,5 @@ I enjoy building and tinkering with software and hardware, in pursuit of learnin
 I go wherever my curiosity leads me. I also post deep-dive research (or at least as deep as my mind can comprehend) on the topics I find most interesting.
 
 This is where I'll share what I'm learning and building.
+
+You can also find me on [GitHub](https://github.com/nico0-v).
