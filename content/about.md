@@ -3,8 +3,10 @@ title: About
 description: A little about me and this site.
 ---
 
-I’m Nico, a DevOps Engineer with a little over four years in the field.
+I'm Nico, a DevOps Engineer with a little over four years of professional experience.
 
-I enjoy building software and tinkering with cloud and self-hosted infrastructure. I like projects that help me understand how systems work and turn ideas into something useful.
+I enjoy building and tinkering with software and hardware, in pursuit of learning and solving real-life problems.
 
-This is where I’ll share what I’m learning and building.
+I go wherever my curiosity leads me. I also post deep-dive research (or at least as deep as my mind can comprehend) on the topics I find most interesting.
+
+This is where I'll share what I'm learning and building.
