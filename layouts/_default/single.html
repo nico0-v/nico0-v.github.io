@@ -1,7 +1,7 @@
 {{/* Local Risotto v0.5.1 override: use .Description for front matter descriptions. See licenses/risotto-MIT.txt. */}}
 {{ define "main" }}
     <header class="content__header">
-        <h1>{{ .Title | markdownify }}</h1>
+        <h1{{ if .Params.hideTitle }} class="visually-hidden"{{ end }}>{{ .Title | markdownify }}</h1>
     </header>
     <div class="content__body">
         {{ .Content }}

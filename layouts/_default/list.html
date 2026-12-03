@@ -1,6 +1,6 @@
 {{/* Local Risotto v0.5.1 override: use .Description for front matter descriptions. See licenses/risotto-MIT.txt. */}}
 {{ define "main" }}
-    <h1 id="{{ .Title | urlize }}">{{ .Title | markdownify }}</h1>
+    <h1 id="{{ .Title | urlize }}"{{ if .Params.hideTitle }} class="visually-hidden"{{ end }}>{{ .Title | markdownify }}</h1>
 
     {{ .Content }}
 

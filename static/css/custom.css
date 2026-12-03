@@ -14,6 +14,7 @@
 
 .main-nav .main-nav__item {
   position: relative;
+  font-size: 0.875rem;
 }
 
 .main-nav .main-nav__submenu {
@@ -47,4 +48,102 @@
 
 .main-nav .main-nav__submenu a {
   display: block;
+}
+
+.page__body h1::before,
+.page__body h2::before,
+.page__body h3::before,
+.page__body h4::before,
+.page__body h5::before,
+.page__body h6::before,
+.page__body blockquote::before {
+  content: none;
+}
+
+.page__body h1,
+.page__body h2,
+.page__body h3,
+.page__body h4,
+.page__body h5,
+.page__body h6 {
+  margin-bottom: 0.5rem;
+}
+
+.page__body h1 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+.page__body h2 {
+  font-size: 1.25rem;
+}
+
+.page__body h3 {
+  font-size: 1.125rem;
+}
+
+.page__body h4 {
+  font-size: 1.0625rem;
+}
+
+.page__body h5 {
+  font-size: 1rem;
+}
+
+.page__body h6 {
+  font-size: 0.9375rem;
+}
+
+.page__body > h1 {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.page__body .content__body p {
+  margin-bottom: 1rem;
+}
+
+.page__body ul li::marker {
+  content: normal;
+}
+
+.page__body hr {
+  height: 1px;
+  margin: 1.5rem 0;
+  border: 0;
+  background: var(--muted);
+}
+
+.page__body hr::after {
+  content: none;
+}
+
+.page__body table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.page__body th,
+.page__body td {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--muted);
+}
+
+.page__body th {
+  border-bottom-color: var(--link);
+  text-align: left;
 }
