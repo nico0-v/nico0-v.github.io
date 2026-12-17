@@ -1,7 +1,8 @@
 ---
 title: About
 description: A little about me and this site.
-hideTitle: true
+ShowReadingTime: false
+ShowBreadCrumbs: false
 ---
 
 I'm Nico, a DevOps Engineer with a little over four years of professional experience.

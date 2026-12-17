@@ -3,7 +3,6 @@ title: "Bats After Dark: Flight, Sound, and Survival"
 date: 2026-12-03
 description: "A brief look at how bats navigate at night and the roles they play in healthy ecosystems."
 draft: true
-toc: true
 ---
 
 ## Formatting guide
