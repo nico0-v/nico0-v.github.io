@@ -3,6 +3,7 @@ locale = 'en-GB'
 title = 'Namespace Oddity'
 author = 'Nico'
 enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
 
 [module]
   [[module.imports]]
@@ -28,31 +29,10 @@ enableRobotsTXT = true
   weight = 20
 
 [[menu.main]]
-  identifier = 'foo'
-  name = 'Foo'
-  url = '/software/foo/'
-  parent = 'software'
-  weight = 10
-
-[[menu.main]]
-  identifier = 'bar'
-  name = 'Bar'
-  url = '/software/bar/'
-  parent = 'software'
-  weight = 20
-
-[[menu.main]]
   identifier = 'infrastructure'
   name = 'Infrastructure'
   url = '/infrastructure/'
   weight = 30
-
-[[menu.main]]
-  identifier = 'baz'
-  name = 'Baz'
-  url = '/infrastructure/baz/'
-  parent = 'infrastructure'
-  weight = 10
 
 [[menu.main]]
   identifier = 'writing'

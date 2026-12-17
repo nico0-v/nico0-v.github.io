@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="{{ "css/custom.css" | relURL }}">
 
 <!-- favicon -->
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
 {{ if os.FileExists "static/favicon.ico" }}<link rel="icon" href="{{ "favicon.ico" | relURL }}">{{ end }}
 {{ if os.FileExists "static/favicon-32x32.png" }}<link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}">{{ end }}
 {{ if os.FileExists "static/favicon-16x16.png" }}<link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16x16.png" | relURL }}">{{ end }}
@@ -30,11 +31,7 @@
 {{ end }}
 
 <!-- OG meta properties -->
-<meta property="og:title" content="{{ with .Title }}{{ . }} &ndash; {{end}}{{ .Site.Title }}" />
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{ . }} &ndash; {{ end }}{{ .Site.Title }}{{ end }}" />
 <meta property="og:url" content="{{ .Page.Permalink }}" />
-{{ if isset .Params "description" }}
-  <meta property="og:description" content="{{ with .Description }}{{ . }} &ndash; {{end}}"/>
-{{ else }}
-  {{ with .Site.Params.description }}<meta property="og:description" content="{{ . }}"/>{{ end }}
-{{ end }}
+{{ with .Description | default .Site.Params.description }}<meta property="og:description" content="{{ . }}"/>{{ end }}
 {{ with .Site.Language.Locale}}<meta property="og:locale" content="{{ . }}" />{{ end }}
