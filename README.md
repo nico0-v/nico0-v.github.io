@@ -2,7 +2,7 @@
 
 A small Hugo site for notes and articles about software, cloud and self-hosted infrastructure.
 
-The site uses the [Risotto](https://github.com/joeroe/risotto) Hugo theme with its Tokyo Night Dark palette.
+The site uses the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) Hugo theme, loaded as a Hugo module. Theme settings are under `[params]` in `hugo.toml`; see the [PaperMod wiki](https://github.com/adityatelange/hugo-PaperMod/wiki) for the options.
 
 ## Edit the pages
 
